@@ -4,6 +4,7 @@ I've been working to configure syslogging in my environment for the past few mon
 In matter of about a week I watched my bucket go from 20GB to 129GB so I knew I had to apply a lifecycle policy to objects stored in this bucket. Sumo Logic would take care of my long term retention and I no longer needed objects in the bucket once they were ingested by Sumo.
 
 1. Navigate to the bucket you want to create a Lifecycle Policy for. Select the **Management** tab
+
 ![image](https://user-images.githubusercontent.com/97760603/157334174-480a9b71-f674-40cb-b124-be3adeafcfb6.png)
 
 2. Click **Create lifecycle rule** to start defining your policy
@@ -26,4 +27,9 @@ You'll be returned to the main Lifecycle policy screen showing you that the poli
 ![image](https://user-images.githubusercontent.com/97760603/157334890-34bdfd5a-dc1d-4d1d-af67-413e0006ae3d.png)
 
 I have not found direct documentation correlating this but apparently it can take up to **48 hours** for the Lifecycle policy to be applied.
+
+As of 03/11 (a few days after initially posting this article) I can confirm that the lifecycle policy is in effect. See the storage metrics below.
+
+![image](https://user-images.githubusercontent.com/97760603/157934089-ff3ee7a1-4771-4570-af2f-39ede5eb9b07.png)
+
 
