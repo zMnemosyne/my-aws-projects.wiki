@@ -1,4 +1,4 @@
-## Notes on CloudFormation Templates
+# Notes on CloudFormation Templates
 Understanding CF as presented by Adrian Cantrill's SAA Demos
 
 * For S3 resources in a CF template, the bucket name ***must be unique***
